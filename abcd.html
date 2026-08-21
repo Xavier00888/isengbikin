@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="abcd.css">
+        <title>Aku Hebat</title>
+        <link rel="icon" href="imgiseng/rajaiyup.jpg" type="image/jpeg">
+    </head>
+    <body>
+        <header class="iyup-header">
+            <img src="imgiseng/rajaiyup.jpg"
+            width="400"
+            height="400"
+            >
+            <h1 class="rajasinga">
+                Halo semua, aku raja iyup
+            </h1>
+        </header>
+
+        <nav class="klik">
+            <a href="sini1.html">Coba klik ini</a>
+            <a href="sini2.html">Coba klik ini juga</a>
+            <a href="sini3.html">Coba klik ini juga apalagi</a>
+        </nav>
+
+        <main>
+            <section class="awalrajaiyup">
+                <h2><b>Tentang Raja Iyup</b></h2>
+                <p>Raja Iyup merupakan ras terakhir dari lightning mcqueen yang memilik kecepatan melebihi cahaya.</p>
+                <p>Dia lahir karena adanya ledakan petir yang dahsya yang bisa menghancurkan seluruh bumi.</p>
+                <p>Satu-satunya cara agar bumi tidak hancur yaitu untuk melahirkan <b>RAJA IYUP</b>.</p>
+            </section>
+
+            <section class="pertanyaan">
+                <h3>Berikan pertanyaan untuk raja iyup:</h3>
+                <form class="pertanyaaniyup">
+                    <textarea name="pesanuser" class="teksiyup" placeholder="Ketik disini..."></textarea>
+                    <button class="tombolkirimiyup" type="submit">KIRIM</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>Copyright 2026 - Raja Iyup</p>
+        </footer>
+    <script>
+        // 1. Find your form on the page
+        const form = document.querySelector('.pertanyaaniyup');
+
+        // 2. Listen for the moment the "Kirim" button is clicked
+        form.addEventListener('submit', function(event) {
+            
+            // This stops the page from refreshing or going to a white screen!
+            event.preventDefault(); 
+
+            // Grab the text the user typed
+            const formData = new FormData(form);
+
+            // Send it to your Python server secretly in the background
+            fetch('http://127.0.0.1:5000/submit', {
+                method: 'POST',
+                body: formData
+            }).then(() => {
+                
+                // Show a success pop-up on the screen
+                alert("Terima kasih! Pertanyaanmu berhasil disimpan.");
+                
+                // THE MAGIC LINE: This instantly empties the text box!
+                form.reset(); 
+            });
+        });
+    </script>
+    </body>
+</html>

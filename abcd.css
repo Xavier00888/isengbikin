@@ -1,0 +1,120 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.rajasinga {
+  font-size: 1.2rem;
+}
+
+.awalrajaiyup{
+    margin-top: 18px;
+    padding: 10px;
+    border-left: 8px solid rgb(226, 43, 70);
+    border-radius: 8px;
+    background-color: aliceblue;
+}
+
+.pertanyaan{
+    margin-top: 18px;
+    padding: 10px;
+    border-left: 8px solid rgb(20, 190, 220);
+    border-radius: 8px;
+    background-color: aliceblue;
+}
+
+.teksiyup{
+    width:100%;
+    height: 100px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-family: inherit;
+    resize: vertical;
+    box-sizing: border-box;
+    transition: 0.25s ease-in-out;
+}
+
+.teksiyup:hover{
+    border-color: #1fc3de;
+    outline: none;
+    box-shadow: 0 0 10px rgba(31, 195, 222, 0.5);
+}
+
+.teksiyup:focus{
+    border-color: #1fc3de;
+    outline: none;
+    box-shadow: 0 0 10px rgba(31, 195, 222, 0.5);
+}
+
+.tombolkirimiyup{
+    display: block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: rgb(20, 190, 220);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tombolkirimiyup:hover{
+    transform: translateY(-3px);
+}
+
+.tombolkirimiyup:active{
+    transform: translateY(0);
+}
+
+.iyup-header {
+    text-align: center;
+    padding: 32px;
+    border-radius: 10px;
+    border-color: black;
+    border-style: groove;
+    background-color:crimson;
+}
+
+.fotosini1,
+.fotosini2,
+.fotosini3{
+    text-align: center;
+}
+
+.klik a,
+.balik1 a,
+.balik2 a,
+.balik3 a{
+    display: inline-block;
+    padding: 8px 16px;
+    margin-right: 6px;
+    margin-top: 18px;
+    background-color: brown;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.klik,
+.balik1,
+.balik2,
+.balik3 {
+    text-align: center;
+}
+
+.klik a:hover,
+.balik1 a:hover,
+.balik2 a:hover,
+.balik3 a:hover {
+    transform: translateY(-3px);
+}
+
+.klik a:active,
+.balik1 a:active,
+.balik2 a:active,
+.balik3 a:active {
+    transform: translateY(0);
+}
